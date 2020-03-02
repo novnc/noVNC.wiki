@@ -1,2 +1,0 @@
-Smule
-_ASWARTOBALI_
