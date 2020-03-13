@@ -26,6 +26,9 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 
 * [digitalocean.com](http://www.digitalocean.com) Digital Ocean's console feature uses noVNC
 
+* [Distrotest]
+(Https://distrotest.net)
+
 * [docker-selenium](https://github.com/elgalu/docker-selenium#novnc) uses noVNC to expose html access to the running selenium browsers performing testing inside the docker containers.
 
 * [easy-novnc](https://github.com/geek1011/easy-novnc): An easy way to run a noVNC instance and proxy with a single binary.
