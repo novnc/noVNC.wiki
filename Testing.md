@@ -26,3 +26,8 @@ Writing Tests
 =============
 
 New tests should be written using the [Mocha](http://visionmedia.github.io/mocha/) test platform and the [Chai](http://chaijs.com/) assertion library. You do not need to do anything special to use these libraries in your tests. The tests should be placed in the `tests` directory, and should follow the naming convention of `test.whatever_it_is_you_are_testing.js`. There are several example tests to get you started.
+
+Linter
+======
+
+We use ESLint to analyze the JavaScript code to flag for style errors. The rules are specified in `.eslintrc`. All new code must pass the linter. To start the lint check run `npm run lint`.
