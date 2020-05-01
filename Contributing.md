@@ -41,8 +41,8 @@ understandable/maintainable to anyone who may be reviewing/accepting/fixing
 the changes*.
 
 - **Code style**: match the current coding style of the file(s) you are
-  working on. We don't have an official coding style guide, but the general
-  idea is:
+  working on. The code must pass our lint checks, see [[Testing#linter]].
+  The general idea is:
   * Use four spaces instead of tabs 
   * prefix private variables and functions with an `_`
 
