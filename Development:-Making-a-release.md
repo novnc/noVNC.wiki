@@ -74,6 +74,14 @@ Beta
    A beta of noVNC 1.1.0 is now available. Lots of changes have been made since
    the last release, but the highlights are:
 
+   **Application:**
+
+     - Something
+     - Something else
+     - Something more
+
+   **Library:**
+
      - Something
      - Something else
      - Something more
