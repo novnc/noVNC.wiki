@@ -52,7 +52,7 @@ Preparation
 Beta
 ----
 
-1. Update the version number in `VERSION`. `package.json` and `snap/snapcraft.yaml` to the format `"X.Y.Z-beta"`, e.g. `"1.1.0-beta"`.
+1. Update the version number in `package.json` to the format `"X.Y.Z-beta"`, e.g. `"1.1.0-beta"`.
 
 1. Commit and tag the version change:
    ```
