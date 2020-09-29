@@ -52,6 +52,10 @@ Uses novnc to acess vm's.
 * [LibVNCServer](http://libvncserver.sourceforge.net): 
   Included as alternative to Java client.
 
+* [macchina.io Remote Manager](https://macchina.io/remote.html):
+  macchina.io Remote Manager provides secure remote access to IoT and other connected devices and includes noVNC to
+  enable browser-based remote control via VNC (in addition to other protocols like HTTP and SSH).
+
 * [MobileVNC](http://www.smartlab.at/mobilevnc/): 
   MobileVNC includes noVNC and has direct WebSocket support in the server. [Demo](https://www.youtube.com/watch?v=Tnp1kcQih2M).
 
