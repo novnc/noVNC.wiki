@@ -94,6 +94,8 @@ Uses novnc to acess vm's.
 
 * [vr.org](http://www.vr.org) HostVirtual's console runs on noVNC
 
+* [vuensee](https://github.com/andersevenrud/vuensee) A noVNC client interface built with Vue 3 and Vite
+
 * [vultr.com](http://www.vultr.com/?ref=6827771) Vultr's console feature uses noVNC
 
 * [WebSockit2me](http://headsup.webs.com) is a WebSocket to TCP gateway for noVNC and a WebSocket Telnet Client built on TclHttpd.
