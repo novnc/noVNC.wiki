@@ -5,6 +5,10 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 * [Amahi](http://www.amahi.org): 
   Available as an [application](http://www.amahi.org/apps/novnc) for Amahi Home Server. [Wiki page](https://wiki.amahi.org/index.php/NoVNC).
 
+* [AO Industries](https://aoindustries.com/):
+  Browser access to Xen virtual server VNC consoles.  Replaces legacy Java Applet as of
+  [Replaced VNC Java Applet+SSL with JavaScript+WebSocket.](https://github.com/aoindustries/aoweb-struts/commit/2edf281b860f864cd6a2b8fef91eaaa09022f69b).
+
 * [Archipel](http://archipelproject.org): Used to supervise virtual machines
 
 * [Brightbox](http://brightbox.com): 
