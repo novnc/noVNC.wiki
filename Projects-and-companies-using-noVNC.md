@@ -101,7 +101,7 @@ Uses novnc to acess vm's.
 
 * [vultr.com](http://www.vultr.com/?ref=6827771) Vultr's console feature uses noVNC
 
-* [WebSockit2me](http://headsup.webs.com) is a WebSocket to TCP gateway for noVNC and a WebSocket Telnet Client built on TclHttpd.
+* [WebSockit2me](http://cloudtk.tcl-lang.org/websockit2me.tml) is a WebSocket to TCP gateway for noVNC and a WebSocket Telnet Client built on TclHttpd.
 
 * [Xen Orchestra](https://xen-orchestra.com/) use noVNC for Web CLI for their management interface for VMs based on Citrix XenServer
 
