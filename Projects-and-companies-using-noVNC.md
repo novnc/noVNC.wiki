@@ -24,7 +24,7 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 * [CloudSigma](http://www.cloudsigma.com):
   Used for VNC console access in their IaaS product.
 
-* [CloudTk](https://wiki.tcl-lang.org/page/CloudTk) uses noVNC to display X11 apps in web page without using SSH Forwarding.
+* [CloudTk](https://wiki.tcl-lang.org/page/CloudTk) uses noVNC to display X11 apps in a web page without using SSH Forwarding.
 
 * [construct](https://github.com/shaneharris/construct): Uses noVNC to view a webvr control room. [Discussion and demo video](https://github.com/novnc/noVNC/pull/827).
 
