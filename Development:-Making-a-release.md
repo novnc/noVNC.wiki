@@ -69,7 +69,7 @@ Beta
    $ git push git@github.com:noVNC/noVNC.git v1.1.0-beta master
    ```
 
-1. Fill out the GitHub release using this template:
+1. Fill out the GitHub release using this template, don't forget to check the "Pre-release" checkbox for the beta:
    ```
    A beta of noVNC 1.1.0 is now available. Lots of changes have been made since
    the last release, but the highlights are:
