@@ -35,7 +35,7 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 * [Distrotest.net](https://distrotest.net)
 Uses novnc to acess vm's.
 
-* [docker-selenium](https://github.com/elgalu/docker-selenium#novnc) uses noVNC to expose html access to the running selenium browsers performing testing inside the docker containers.
+* [docker-selenium](https://github.com/SeleniumHQ/docker-selenium#using-your-browser-no-vnc-client-is-needed) uses noVNC to expose html access to the running selenium browsers performing testing inside the docker containers.
 
 * [easy-novnc](https://github.com/geek1011/easy-novnc): An easy way to run a noVNC instance and proxy with a single binary.
 
