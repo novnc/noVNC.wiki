@@ -95,6 +95,8 @@ Uses novnc to acess vm's.
 
 * [ThinLinc](https://www.cendio.com/products/thinlinc/): Cendio's ThinLinc Web Access (HTML5 client) is based on noVNC. [Web Access Feature page](https://www.cendio.com/products/thinlinc/features/html5.xhtml)
 
+* [Victron Energy](https://victronenergy.com): the GX/Venus remote console is shown with noVNC.
+
 * [VM Dashboard](https://vmdashboard.org): HTML5 and PHP based dashboard that uses libvirt to manage virtual machines running on the KVM/QEMU hypervisor. Uses noVNC for console connection to the virtual machines.
 
 * [vr.org](http://www.vr.org) HostVirtual's console runs on noVNC
