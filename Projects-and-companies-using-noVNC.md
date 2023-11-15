@@ -98,7 +98,7 @@ Uses novnc to acess vm's.
 
 * [TestChameleon](http://blog.testbirds.com/a-short-introduction-to-testchameleon/) uses noVNC to allow clients testing their product on any virtual Desktop environment out there, inside their browser. Sometimes we use it to [play Doom on an iPhone in a virtual Windows 7](https://www.linkedin.com/pulse/things-you-can-do-testchameleon-episode-1-doom-florian-schmitt) 
 
-* [ThinLinc](https://www.cendio.com/products/thinlinc/): Cendio's ThinLinc Web Access (HTML5 client) is based on noVNC. [Web Access Feature page](https://www.cendio.com/products/thinlinc/features/html5.xhtml)
+* [ThinLinc](https://www.cendio.com/products/thinlinc/): Cendio's ThinLinc Web Access (HTML5 client) is based on noVNC. [Web Access Feature page](https://www.cendio.com/what/features/html5/)
 
 * [Victron Energy](https://victronenergy.com): the GX/Venus remote console is shown with noVNC.
 
