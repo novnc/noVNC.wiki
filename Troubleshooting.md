@@ -16,27 +16,21 @@ This is seen when using noVNC without an encrypted connection. It is not enough 
 Follow the steps in the [websockify encryption page](https://github.com/kanaka/websockify/wiki/Encrypted-Connections) to enable HTTPS.
 ## Getting Diagnostic Output
 
-You will need console logging support in the browser. Recent Chrome
-and Opera versions have built in support. Firefox has a nice extension
-called "firebug" that gives console logging support.
+Logs for noVNC are written to the browser's Javascript console.
 
-First, load the noVNC page with `logging=debug` added to the query string.
-For example `vnc.html?logging=debug`.
+First, load the noVNC page with `logging=debug` added to the query string,
+for example `vnc.html?logging=debug`. Alternatively, change logging in the settings.
 
-Then, activate the Javascript console in your browser.  With Chrome it can
-be activate using Ctrl+Shift+J and then switching to the "Console"
-tab. With firefox+firebug, it can be activated using Ctrl+F12. In iOS (iPhone 
-and iPad) you can activate the Debug Console via the main Settings app under 
-Safari->Developer->Debug Console.
+Then, open the Javascript console in your browser:
+* With Chrome it can be opened using Ctrl+Shift+J and then switching to the "Console" tab. 
+* With Firefox, it can be opened using F12.
+* In iOS (iPhone and iPad) you can activate the Debug Console via the main Settings app
+under Safari->Developer->Debug Console.
 
 Now reproduce the problem. The console log output will give more
 information about what is going wrong and where in the code the
 problem is located.
 
-If you suspect a problem with the web-socket-js flash emulator you can
-turn on debugging by setting `window.WEB_SOCKET_DEBUG=1;` in
-include/websock.js. This will enable Flash debug output to the web debug
-console.
 
 ## Reporting Issues
 
