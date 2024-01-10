@@ -34,7 +34,7 @@ problem is located.
 
 ## Reporting Issues
 
-If you file a issue/bug, it is very helpful for me to have the last
-page of console output leading up the problem in the issue report.
-Other helpful issue/bug information: browser version, OS version,
-noVNC git version, and VNC server name/version.
+If you file an issue or bug, it is very helpful to have the last
+page of console output leading up to the problem in the issue report.
+
+For more info on what to include in the bug report, see the questions in the [issue report form](https://github.com/novnc/noVNC/issues/new?assignees=&labels=&projects=&template=bug_report.md)
