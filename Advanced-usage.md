@@ -1,3 +1,5 @@
+Below are some tips for more advanced usage.
+
 * See the [websockify encryption page](https://github.com/kanaka/websockify/wiki/Encrypted-Connections) for how to use or troubleshoot encrypted WebSocket connections.
 
 * `tightvnc` provide a nice startup script that can be used to run
