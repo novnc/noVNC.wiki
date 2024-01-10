@@ -29,19 +29,19 @@ Below are some tips for more advanced usage.
     share. The port that it runs on is the display number + 5900 (i.e.
     5900 in the case above).
 
-* To run the python proxy directly without using launch script (to
+* To run the python proxy directly without using novnc_proxy script (to
   pass additional options for example):
 
     ```
-    ./utils/websockify source_port target_addr:target_port
-    ./utils/websockify 8787 localhost:5901
+    ./utils/websockify/run source_port target_addr:target_port
+    ./utils/websockify/run 8787 localhost:5901
     ```
 
 * To activate the mini-webserver in websockify use the `--web DIR`
   option:
 
     ```
-    ./utils/websockify --web ./ 8787 localhost:5901
+    ./utils/websockify/run --web ./../.. 8787 localhost:5901
     ```
 
 
