@@ -18,9 +18,7 @@ following any of these guidelines, feel free to let us know.
 
 ## Checklist for commits and pull requests
 
-The general rule is *Do the work up front to make code changes
-understandable/maintainable to anyone who may be reviewing/accepting/fixing
-the changes*.
+To make your changes as understandable and maintainable as possible, please follow the checklist below. 
 
 - **Code style**: match the current coding style of the file(s) you are
   working on. The code must pass our lint checks, see [[Testing#linter]].
