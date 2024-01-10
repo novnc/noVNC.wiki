@@ -7,7 +7,13 @@ If you are using a self-signed certificate and are having trouble connecting and
 
     handler exception: [Errno 1] _ssl.c:392: error:14094418:SSL routines:SSL3_READ_BYTES:tlsv1 alert unknown ca
 
+### HTTPS is required for full functionality
 
+This is seen when using noVNC without an encrypted connection. It is not enough to just change the URL to `https://`, since this will trigger this error message from websockify/novnc_proxy:
+
+    SSL connection but '/home/user/noVNC/utils/websockify/self.pem' not found
+
+Follow the steps in the [websockify encryption page](https://github.com/kanaka/websockify/wiki/Encrypted-Connections) to enable HTTPS.
 ## Getting Diagnostic Output
 
 You will need console logging support in the browser. Recent Chrome
