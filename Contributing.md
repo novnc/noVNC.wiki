@@ -2,39 +2,21 @@ We accept code via pull requests. There are several guidelines that
 we expect contributors submitting code requests to follow. If you have issues
 following any of these guidelines, feel free to let us know.
 
-## Committer Requirements:
+## Contributor expectations
 
-- **Respect**: Be respectful of project users and contributors (even if
+- **Respect**: Be respectful to other project users and contributors (even if
   they are not being respectful).
 
-- **Attribution/Licenses**: do not include code with unclear licenses or
+- **Attribution/Licenses**: Do not include code with unclear licenses or
   that is incompatible with the existing project licenses. Cite any third
   party code in the commit, in code comments, and the project documentation.
 
-
-## Committer Expectations:
-
-- **Support the community**: provide feedback for issue reports and
-  mailinglist questions (https://groups.google.com/forum/#!forum/novnc).
-
-- **Pull requests**: Review pull requests and give feedback to help the
-  submitter improve the proposed changes. Merge pull requests once they are
-  of high quality and align with project goals/vision.
-
-- **Collaborate**: for non-obvious changes seek review/input from other
-  team members.
-
-- **Support upstream**: noVNC and websockify are used by other projects with
-  large user bases (e.g. OpenStack, ThinLinc). Try not to make changes that
-  break upstream projects, or if you must make breaking changes make sure it
-  is well documented and give plenty of warning.
-
-- **Testing**: test noVNC and websockify with multiple browsers. Test
-  websockify with python 2.4 - 3.X. Additionally, you are encoraged to write
+- **Testing**: Test noVNC and websockify with multiple browsers. Test
+  websockify with python 2.4 - 3.X. Additionally, you are encouraged to write
   automated unit tests using Mocha -- see [[Testing]] 
 
 
-## Code Commit (and pull request) Checklist
+## Checklist for commits and pull requests
 
 The general rule is *Do the work up front to make code changes
 understandable/maintainable to anyone who may be reviewing/accepting/fixing
@@ -78,3 +60,20 @@ the changes*.
   - how the change was tested
   - cite any third party code including the license and the original location
     and author
+
+## noVNC maintainer goals
+
+- **Support the community**: Provide feedback for issue reports and
+  mailinglist questions (https://groups.google.com/forum/#!forum/novnc).
+
+- **Pull requests**: Review pull requests and give feedback to help the
+  submitter improve the proposed changes. Merge pull requests once they are
+  of high quality and align with project goals/vision.
+
+- **Collaborate**: For non-obvious changes seek review/input from other
+  maintainers.
+
+- **Support upstream**: noVNC and websockify are used by other projects with
+  large user bases (e.g. OpenStack, ThinLinc). Try not to make changes that
+  break upstream projects, or if you must make breaking changes make sure it
+  is well documented and give plenty of warning.
