@@ -93,6 +93,8 @@ Uses novnc to acess vm's.
 * [Proxmox VE 3.3](http://proxmox.com): Proxmox VE uses noVNC to
   implement HTML5 console. [Proxmox noVNC project repository](https://git.proxmox.com/?p=novnc-pve.git;a=summary).
 
+* [Siglent](https://int.siglent.com/): Used to view the screen of the oscilloscopes. At least the SDS 1104X-E uses noVNC. Many others probably do too. 
+
 * [SlapOS](http://www.slapos.org): 
   Used for VNC access to IaaS system platform [ViFiB](http://www.vifib.net) (pre-release). Github [project repository](http://github.com/SlapOS/slapos). 
 
