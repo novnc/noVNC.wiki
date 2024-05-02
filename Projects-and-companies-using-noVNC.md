@@ -100,6 +100,8 @@ Uses novnc to acess vm's.
 * [SlapOS](http://www.slapos.org): 
   Used for VNC access to IaaS system platform [ViFiB](http://www.vifib.net) (pre-release). Github [project repository](http://github.com/SlapOS/slapos). 
 
+* [Stardust](https://stardust.spaceness.one): Cloud workspace streaming platform, allowing you to use disposable Linux systems that spin up in seconds. 
+
 * [TestChameleon](http://blog.testbirds.com/a-short-introduction-to-testchameleon/) uses noVNC to allow clients testing their product on any virtual Desktop environment out there, inside their browser. Sometimes we use it to [play Doom on an iPhone in a virtual Windows 7](https://www.linkedin.com/pulse/things-you-can-do-testchameleon-episode-1-doom-florian-schmitt) 
 
 * [ThinLinc](https://www.cendio.com/products/thinlinc/): Cendio's ThinLinc Web Access (HTML5 client) is based on noVNC. [Web Access Feature page](https://www.cendio.com/what/features/html5/)
