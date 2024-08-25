@@ -35,7 +35,9 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 * [digitalocean.com](http://www.digitalocean.com) Digital Ocean's console feature uses noVNC
 
 * [Distrotest.net](https://distrotest.net)
-Uses novnc to acess vm's.
+Uses novnc to access vm's.
+
+* [DistroSea.com](https://distrosea.com/) Uses noVNC to access VM's like distrotest.net
 
 * [docker-selenium](https://github.com/SeleniumHQ/docker-selenium#using-your-browser-no-vnc-client-is-needed) uses noVNC to expose html access to the running selenium browsers performing testing inside the docker containers.
 
