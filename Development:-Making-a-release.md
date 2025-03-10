@@ -49,6 +49,8 @@ Preparation
    $ git checkout -- po/*.po
    ```
 
+1. Update the Websockify source URL in `snap/snapcraft.yaml` to reference the [latest release](https://github.com/novnc/websockify/releases/latest).
+
 Beta
 ----
 
