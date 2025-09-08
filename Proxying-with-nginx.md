@@ -5,7 +5,7 @@ To install the latest **Nginx** you can either:
 * build it from source
 * get a packaged-for-your-distro option
 
-Both options are documented on the [nginx wiki](http://wiki.nginx.org/Install).
+Both options are documented on the [nginx docs](https://nginx.org/en/docs/install.html).
 
 # Configure Nginx
 In Nginx you need 3 items in your config:
