@@ -25,7 +25,7 @@ In Nginx you need 3 items in your config:
         listen 80; # consider using 443, see below
         server_name example.com;
         <other_config>
-        location /websockify {
+        location /vncws/websockify {
               proxy_http_version 1.1;
               proxy_pass http://vnc_proxy/;
               proxy_set_header Upgrade $http_upgrade;
