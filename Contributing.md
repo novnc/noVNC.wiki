@@ -11,6 +11,10 @@ following any of these guidelines, feel free to let us know.
   that is incompatible with the existing project licenses. Cite any third
   party code in the commit, in code comments, and the project documentation.
 
+- **AI/LLMs**: Contributions can not include LLM-generated content. Please
+  see [our AI policy](https://github.com/novnc/noVNC/blob/master/AI_POLICY.md)
+  for more details.
+
 - **Testing**: Test noVNC and websockify with multiple browsers. Test
   websockify with python 2.4 - 3.X. Additionally, you are encouraged to write
   automated unit tests using Mocha -- see [[Testing]] 
